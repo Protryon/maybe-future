@@ -1,4 +1,6 @@
-use std::{
+#![no_std]
+
+use core::{
     future::Future,
     pin::Pin,
     task::{Context, Poll},
